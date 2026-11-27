@@ -11,7 +11,7 @@
   <a href="https://github.com/shrxyas-246/Signopsis"><img src="./assets/card-signopsis.svg" width="49%" alt="Signopsis — two-way sign-language interpreter"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/shrxyas-246/Urban-Twin"><img src="./assets/card-urbantwin.svg" width="49%" alt="UrbanTwin — generative building design"/></a>
+  <a href="https://enterprise-it-rag-bot.vercel.app"><img src="./assets/card-itrag.svg" width="49%" alt="IT RAG Copilot — corrective-RAG IT support assistant"/></a>
   <a href="https://switch-yard.vercel.app"><img src="./assets/card-switchyard.svg" width="49%" alt="SwitchYard — live railway-station control"/></a>
 </p>
 
