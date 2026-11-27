@@ -11,7 +11,7 @@
   <a href="https://github.com/shrxyas-246/Signopsis"><img src="./assets/card-signopsis.svg" width="49%" alt="Signopsis — two-way sign-language interpreter"/></a>
 </p>
 <p align="center">
-  <a href="https://enterprise-it-rag-bot.vercel.app"><img src="./assets/card-itrag.svg" width="49%" alt="IT RAG Copilot — corrective-RAG IT support assistant"/></a>
+  <a href="https://github.com/shrxyas-246/Enterprise-IT-RAG-bot-"><img src="./assets/card-itrag.svg" width="49%" alt="IT RAG Copilot — corrective-RAG IT support assistant"/></a>
   <a href="https://switch-yard.vercel.app"><img src="./assets/card-switchyard.svg" width="49%" alt="SwitchYard — live railway-station control"/></a>
 </p>
 
@@ -26,6 +26,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/shreyas-s-a94236324">linkedin</a> &nbsp;·&nbsp;
   <a href="https://switch-yard.vercel.app">switch-yard.vercel.app</a> &nbsp;·&nbsp;
-  <a href="https://enterprise-it-rag-bot.vercel.app">enterprise-it-rag-bot.vercel.app</a> &nbsp;·&nbsp;
+  <a href="https://github.com/shrxyas-246/Enterprise-IT-RAG-bot-">it-rag-copilot (repo)</a> &nbsp;·&nbsp;
   <a href="https://github.com/shrxyas-246?tab=repositories">all repos</a>
 </p>
